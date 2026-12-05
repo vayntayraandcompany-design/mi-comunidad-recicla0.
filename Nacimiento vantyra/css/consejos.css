@@ -1,0 +1,128 @@
+.hero {
+    padding: 32px 24px;
+}
+
+.hero p {
+    max-width: 640px;
+}
+
+.hero-img {
+    position: relative;
+    z-index: 2;
+    margin-top: 18px;
+}
+
+.hero-img img {
+    display: block;
+    width: min(420px, 100%);
+    height: auto;
+    border-radius: 16px;
+    border: 2px solid var(--color-primary);
+}
+
+.consejos-titulo {
+    max-width: 760px;
+    margin: 32px auto 16px;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    color: #fff;
+    background: rgba(0, 0, 0, .55);
+    border-radius: 14px;
+}
+
+.tabla-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background: #fff;
+    border: 2px solid var(--fondo-secundario);
+    border-radius: var(--radius);
+}
+
+.tabla-consejos {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+.tabla-consejos th {
+    padding: 14px 12px;
+    text-align: left;
+    background: var(--fondo-secundario);
+    color: #fff;
+    font-size: .95rem;
+}
+
+.tabla-consejos td {
+    padding: 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: .95rem;
+}
+
+.tabla-consejos tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.tabla-consejos tbody tr:nth-child(even) {
+    background: var(--letra);
+}
+
+.tabla-consejos td:first-child {
+    width: 110px;
+}
+
+.tabla-consejos td img {
+    display: block;
+    width: 90px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: var(--letra);
+}
+
+.tabla-consejos td:last-child {
+    color: var(--fondo-secundario);
+    font-weight: 600;
+}
+
+.volver {
+    margin: 28px 0 0;
+    text-align: center;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 10px 24px;
+    background: var(--color-primary);
+    color: var(--fondo-principal);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 2px solid var(--fondo-secundario);
+    transition: transform .15s ease, background var(--transition);
+}
+
+.btn-volver:hover,
+.btn-volver:focus-visible {
+    background: var(--letra);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+    .tabla-consejos td:first-child {
+        width: 80px;
+    }
+
+    .tabla-consejos td img {
+        width: 64px;
+        height: 52px;
+    }
+
+    .tabla-consejos th,
+    .tabla-consejos td {
+        padding: 8px;
+        font-size: .85rem;
+    }
+}

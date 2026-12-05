@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puntos de reciclaje | Mi Comunidad Recicla</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/puntos.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/img/logo-removebg-preview.png" alt="Logo de Mi Comunidad Recicla" height="90" width="90">
+        </a>
+        <div class="header-texto">
+            <h1>Mi Comunidad Recicla</h1>
+            <p>Transformando residuos en oportunidades</p>
+        </div>
+        <nav>
+            <a href="index.html" class="btn-contacto">Volver al inicio</a>
+        </nav>
+        <nav>
+            <a href="soporte.html" class="btn-contacto">Soporte</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Puntos de reciclaje</h2>
+            <p>Encuentra dónde reciclar en Tultitlán.</p>
+            <input id="q" type="search" placeholder="Buscar colonia o material" aria-label="Buscador">
+            <div class="chips" id="chips"></div>
+        </section>
+
+        <section class="informacion materiales">
+            <h2>Dónde reciclar cada material</h2>
+            <div class="mat-grid">
+                <article class="mat" data-m="papel">
+                    <h3>Papel y cartón</h3>
+                    <ul>
+                        <li><b>Banco de Materiales Reciclables (Alcamare)</b><br>C. 16 de Septiembre 9, Mz 001, Col.
+                            Nativitas, C.P. 54900<br>Tel: 552 777 06 04 · 461 377 78 55<br>Horario: Lun–Mié 8:00–17:30
+                            (confirmar otros días)<br><button type="button" class="ver"
+                                data-q="Banco de Materiales Reciclables, C. 16 de Septiembre 9, Nativitas, 54900 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                    </ul>
+                </article>
+                <article class="mat" data-m="plastico">
+                    <h3>Plástico</h3>
+                    <ul>
+                        <li><b>Banco de Materiales Reciclables (Alcamare)</b><br>C. 16 de Septiembre 9, Mz 001, Col.
+                            Nativitas, C.P. 54900<br>Tel: 552 777 06 04 · 461 377 78 55<br>Horario: Lun–Mié 8:00–17:30
+                            (confirmar otros días)<br><button type="button" class="ver"
+                                data-q="Banco de Materiales Reciclables, C. 16 de Septiembre 9, Nativitas, 54900 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                        <li><b>Recsasi Tultitlán</b><br>C. Ahuehuetes 1, Mz 081, Col. Lázaro Cárdenas, C.P.
+                            54900<br>Tel: 558 871 40 64<br>Horario: Lun–Vie 9:00–18:00 · Sáb 9:00–14:00<br><button
+                                type="button" class="ver"
+                                data-q="Recsasi Tultitlán, C. Ahuehuetes 1, Lázaro Cárdenas, 54900 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                        <li><b>Reciclados Marcos &amp; Marcos</b><br>C. 2da Sur 2, Bodega 1, Col. Independencia, C.P.
+                            54915<br>Tel: 55 8986 2583<br>Horario: Lun–Vie 9:00–16:00<br><button type="button"
+                                class="ver"
+                                data-q="Reciclados Marcos &amp; Marcos, Calle 2da Sur 2, Independencia, 54915 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                    </ul>
+                </article>
+                <article class="mat" data-m="vidrio">
+                    <h3>Vidrio</h3>
+                    <ul>
+                        <li><b>Compra-venta de vidrio y aluminio (Sergio Ángeles Rojo)</b><br>Av. San Antonio 30, local
+                            A, Tultitlán<br><button type="button" class="ver"
+                                data-q="Av. San Antonio 30, Tultitlán, Estado de México">Ver en el mapa</button></li>
+                        <li><b>Compra-venta de vidrio y aluminio (Gregorio Ordaz Ramírez)</b><br>Av. La Perla s/n, Col.
+                            Buenavista, Tultitlán<br><button type="button" class="ver"
+                                data-q="Av. La Perla, Buenavista, Tultitlán, Estado de México">Ver en el mapa</button>
+                        </li>
+                    </ul>
+                    <p class="nota">No hay un centro de acopio de vidrio de envases confirmado. Estos negocios compran o
+                        venden vidrio usado según directorios; llama antes.</p>
+                </article>
+                <article class="mat" data-m="metal">
+                    <h3>Metal</h3>
+                    <ul>
+                        <li><b>Recsasi Tultitlán</b><br>C. Ahuehuetes 1, Mz 081, Col. Lázaro Cárdenas, C.P.
+                            54900<br>Tel: 558 871 40 64<br>Horario: Lun–Vie 9:00–18:00 · Sáb 9:00–14:00<br><button
+                                type="button" class="ver"
+                                data-q="Recsasi Tultitlán, C. Ahuehuetes 1, Lázaro Cárdenas, 54900 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                        <li><b>Grupo Intermediario Acerero</b><br>Av. La Palma 6, int. 1, Col. Isidro Fabela, C.P.
+                            54900<br>Tel: 55 5888 3314 · 55 5888 3315<br><button type="button" class="ver"
+                                data-q="Av. La Palma 6, Isidro Fabela, 54900 Tultitlán, Estado de México">Ver en el
+                                mapa</button></li>
+                        <li><b>Dago Reciclados</b><br>Calle 2 No. 84, Parque Industrial Cartagena, C.P. 54918<br><button
+                                type="button" class="ver"
+                                data-q="Calle 2 84, Parque Industrial Cartagena, 54918 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                        <li><b>Compra y venta de metales</b><br>Av. José López Portillo 130-B, Sta. María Cuautepec,
+                            C.P. 54910<br>Tel: 55 6579 6763<br><button type="button" class="ver"
+                                data-q="Av. José López Portillo 130 B, Santa María Cuautepec, 54910 Tultitlán, Estado de México">Ver
+                                en el mapa</button></li>
+                        <li><b>Compra-venta de vidrio y aluminio (Sergio Ángeles Rojo)</b><br>Av. San Antonio 30, local
+                            A, Tultitlán<br><button type="button" class="ver"
+                                data-q="Av. San Antonio 30, Tultitlán, Estado de México">Ver en el mapa</button></li>
+                        <li><b>Compra-venta de vidrio y aluminio (Gregorio Ordaz Ramírez)</b><br>Av. La Perla s/n, Col.
+                            Buenavista, Tultitlán<br><button type="button" class="ver"
+                                data-q="Av. La Perla, Buenavista, Tultitlán, Estado de México">Ver en el mapa</button>
+                        </li>
+                    </ul>
+                </article>
+                <article class="mat" data-m="electronicos">
+                    <h3>Electrónicos</h3>
+                    <p class="nota">Dentro de Tultitlán no hay un punto fijo confirmado. La opción más cercana es el
+                        Reciclatrón de la Ciudad de México (gratis, 9:00 a 16:00, con jornadas en distintas sedes): <a
+                            href="https://www.sedema.cdmx.gob.mx/comunicacion/nota/reciclatron-2026-calendario-sedes"
+                            target="_blank" rel="noopener">consulta sedes y fechas</a>. Recibe computadoras, celulares,
+                        pilas, cables y electrodomésticos pequeños.</p>
+                </article>
+                <article class="mat" data-m="organico">
+                    <h3>Orgánico</h3>
+                    <p class="nota">Dentro de Tultitlán no hay un centro de composta público confirmado. El Reglamento
+                        de Limpia pide separar los orgánicos y entregarlos al servicio de recolección. En casa puedes
+                        hacer composta con restos de fruta, verdura, cáscaras de huevo y café.</p>
+                </article>
+            </div>
+            <p class="nota" id="sin-res" hidden>No hay puntos que coincidan con tu búsqueda.</p>
+        </section>
+
+        <section class="mapa">
+            <iframe id="mapa" title="Mapa de ubicación del punto de reciclaje" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?output=embed&q=Tultitl%C3%A1n%2C%20Estado%20de%20M%C3%A9xico"></iframe>
+        </section>
+        <p class="mapa-nota">Elige un punto con "Ver en el mapa" para ver su ubicación exacta. Si la dirección está
+            incompleta, el mapa es aproximado: confirma por teléfono.</p>
+
+        <section class="informacion">
+            <h2>Información</h2>
+            <div id="det"></div>
+            <div class="lista" id="list"></div>
+            <p class="fuente">Datos tomados de directorios en línea (Recicla México, Hipnal, Dirind, Guía México y
+                Cuéntame del Unicel). Pueden cambiar: confirma horario y materiales por teléfono antes de ir.</p>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+        <p>&copy; 2026 Mi Comunidad Recicla · Tultitlán, Estado de México</p>
+    </footer>
+
+    <script src="js/scrpts.js"></script>
+</body>
+
+</html>
